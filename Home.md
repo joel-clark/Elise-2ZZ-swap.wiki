@@ -3,3 +3,5 @@
 [[Celica parts list|Celica parts list]]
 
 [[Elise engine conversion examples|EliseConvertExamples]]
+
+[[Elise Parts Diagrams|ElisePartsDiagrams]]
