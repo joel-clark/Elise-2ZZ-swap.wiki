@@ -5,3 +5,7 @@
 [[Elise engine conversion examples|EliseConvertExamples]]
 
 [[Elise Parts Diagrams|ElisePartsDiagrams]]
+
+[[Problems requiring solutions|Problems requiring solutions]]
+
+[[Engine and Gearbox Options|Engine and Gearbox Options]]
