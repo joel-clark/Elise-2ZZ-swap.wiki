@@ -22,11 +22,10 @@
 * New Toyota oil pump + gasket yam6 £76 + £6
 * Uprated oil pump gear various suppliers ~£200
 
-
 ##Gearbox
 Basically have three options here
 * Retain Celica gearbox without LSD £free with some modification required for selector.
 * Celica Gearbox with LSD £400 to source and fit Toyota LSD
-* MR2 Gearbox, retrofit Celica rations and LSD £600 to source and engineer
+* MR2 Gearbox, retrofit Celica ratios and LSD £600 to source and engineer
 
-* Also heavily recommended to refill with Redline MT90 gearbox oil £40
+* Also heavily recommended to refill gearbox with Redline MT90 gearbox oil £40
