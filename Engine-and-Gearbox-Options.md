@@ -3,7 +3,7 @@
 
 ### Mandatory (minimum!)
 * Lift bolts £3 from Toyota / yam6
-* Gasket refresh [FAI Gasket kit](https://www.amazon.co.uk/gp/product/B00P4CRL24/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1) £60
+* Gasket refresh [FAI Gasket kit](https://www.amazon.co.uk/gp/product/B00P4CRL24/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1) £60 or a full head overhaul kit at [eliseparts](https://www.eliseparts.com/shop/cylinder-head/gaskets-seals/toyota-2zz-head-gasket-set/) £134
 * Chain tensioner O-Ring upgrade £free
 * Clean VVTI and VVTL oil filters £free
 * Clean throttle body Idle Control Valve (ICV) and regasket £5
