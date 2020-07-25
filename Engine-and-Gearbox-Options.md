@@ -21,6 +21,7 @@
 * New flywheel bolts [Elise parts](https://www.eliseparts.com/shop/engine-block/fasteners-fixings/toyota-2zz-flywheel-bolts-a120e6197s/) £59 +vat
 * New Toyota oil pump + gasket yam6 £76 + £6
 * Uprated oil pump gear various suppliers ~£200
+* Crank seals if required ~ £10 each
 
 ## Gearbox
 Basically have three options here
