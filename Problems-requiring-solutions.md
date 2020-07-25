@@ -7,6 +7,7 @@
 
 * Engine/gearbox mounts
 * Fuel system (Elise fuel tank -> 2zz fuel rail)
+* Exhaust (inspiration available at [eliseparts](https://www.eliseparts.com/shop/exhaust-system-1/exhausts-silencers/ultimate-2zz-vvti-manifold-de-cat-pipe/)
 * Gear shifter mechanism + cables
 * Throttle + clutch linkages
 * Coolant system (2zz -> original rad?)
